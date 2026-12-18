@@ -1,0 +1,25 @@
+{
+  "id": "/calendar/",
+  "name": "Lịch",
+  "short_name": "Lịch",
+  "description": "A Vietnamese calendar for a Samsung TV, with birthdays and holidays.",
+  "start_url": "/calendar/",
+  "scope": "/calendar/",
+  "display": "fullscreen",
+  "background_color": "#e7f6ff",
+  "theme_color": "#1e4fa8",
+  "icons": [
+    {
+      "src": "icons/hearth-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/hearth-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
