@@ -1,7 +1,22 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-18T19:04:06.120Z",
-  "salt": "7rtQpB0lE7jT68rqkt4l7w==",
-  "iv": "ZyL2nXOQlSQgXOim",
-  "ciphertext": "xnfJ9N/YZWFHcB/IJNS+Rp/vCZ6RdUP3BEs5GkfVfj6aCcyp1hSAuQYucjSo7B4dRaDFdqwTlySHC98xiWc5JCz4Sn+Mja+TnM4DVLWwGUq63XvIyaQSpQ8ZujufHbi35dCbTa2Or6AwA7yqSD4Ii1HawvU950uUyR4agq2KB6Q/GzdPMVtVTqaGTETgx3f6Wf36Q1wOw/JN+HtM/rvofVmyY7/mnczIIpx2k0bavP8AoX5i73u9zExRlqabdCQBnkHLea8S+D2Sf2Y9YJfs4lc5XLkVbzYsVEL1FlengCESuz1dKpaQ"
+  "publishedAt": "2026-12-18T21:43:42.357Z",
+  "entries": [
+    {
+      "kind": "holiday",
+      "name": "New Year",
+      "month": 1,
+      "day": 1,
+      "message": "Happy New Year",
+      "id": "starter-1"
+    },
+    {
+      "kind": "holiday",
+      "name": "Christmas",
+      "month": 12,
+      "day": 25,
+      "message": "Merry Christmas",
+      "id": "starter-2"
+    }
+  ]
 }

@@ -4,8 +4,14 @@
     <meta charset="utf-8" />
     <meta http-equiv="refresh" content="0; url=/calendar/" />
     <title>Lịch</title>
-    <link rel="canonical" href="https://levispace.com/calendar/" />
-    <script>location.replace("/calendar/");</script>
+    <link rel="canonical" href="https://leviplace.com/calendar/" />
+    <script>
+      if (location.protocol === "http:" && /(^|\.)leviplace\.com$/.test(location.hostname)) {
+        location.replace("https://" + location.host + "/calendar/");
+      } else {
+        location.replace("/calendar/");
+      }
+    </script>
   </head>
   <body>
     <p><a href="/calendar/">Open Lịch</a></p>
